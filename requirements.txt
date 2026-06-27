@@ -1,0 +1,25 @@
+# Core orchestration (unpinned — conda env uses Python 3.11; pip resolves latest compatible set)
+llama-index-core
+llama-index-embeddings-google-genai
+llama-index-llms-google-genai
+llama-index-vector-stores-pinecone
+llama-index-readers-file
+
+# Vector store + Google SDK
+pinecone
+google-genai
+
+# Evaluation (langchain-community 0.3.x required — 0.4+ breaks RAGAS vertexai import)
+ragas
+langchain-community>=0.3.27,<0.4.0
+langchain-openai>=0.3.28,<0.4.0
+langchain-core>=0.3.86,<0.4.0
+
+# Config + data models
+python-dotenv
+pydantic
+pydantic-settings
+
+# Testing
+pytest
+pytest-mock
